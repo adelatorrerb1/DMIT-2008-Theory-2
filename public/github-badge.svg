@@ -1,0 +1,20 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="127"
+     height="36"
+     viewBox="0 0 127 36">
+  <rect width="127"
+        height="36"
+        rx="8"
+        fill="#24292f"/>
+  <text x="63.5"
+        y="18"
+        fill="#ffffff"
+        font-family="Arial, sans-serif"
+        font-size="13"
+        font-weight="bold"
+        text-anchor="middle"
+        dominant-baseline="middle">
+    View GitHub
+  </text>
+</svg>
